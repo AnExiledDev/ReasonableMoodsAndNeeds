@@ -31,7 +31,7 @@ The only Harmony patch is battle focus. It only runs when a pawn gains a memory,
 
 ## Status
 
-It compiles clean against the 1.6 and 1.7 reference assemblies and the core logic has unit tests, but it hasn't been run inside the game yet. I'm testing it on my own PC before it goes on the Workshop, using [docs/testing-checklist.md](docs/testing-checklist.md). Odyssey's thoughts weren't part of the data the categories were tuned against, so expect a few of those to land in "everything else" for now.
+It builds for 1.6 and 1.7 and the core logic has unit tests. The 1.7 build has also been run against the real 1.7.5041 game code and defs outside the game: thoughts, breaks and needs all change and go back to vanilla correctly. It hasn't been played in the game yet. I'm testing it on my own PC before it goes on the Workshop, using [docs/testing-checklist.md](docs/testing-checklist.md). Odyssey's thoughts weren't part of the data the categories were tuned against, so expect a few of those to land in "everything else" for now.
 
 You can add it to an existing colony. Removing it puts the thought, break and need numbers back to vanilla on the next launch. One thing does stick: a social memory (an insult, a nice chat) stores its opinion value in your save when it's created. So changing the opinion sliders only affects new social memories, and the ones made while the mod was on keep their tuned value until they fade.
 

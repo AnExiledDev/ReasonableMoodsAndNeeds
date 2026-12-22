@@ -128,6 +128,8 @@
       <li>TeetotalerVsAddict</li>
       <li>TeetotalerVsChemicalInterest</li>
       <li>ChemicalInterestVsTeetotaler</li>
+      <li>Hungover</li>
+      <li>Inebriated</li>
     </thoughts>
     <defNameContains>
       <li>DrugDesire</li>
@@ -252,6 +254,7 @@
       <li>WitnessedDeathBloodlust</li>
       <li>HumanLeatherApparelHappy</li>
       <li>ChildlikePositivity</li>
+      <li>Pyrophobia</li>
     </thoughts>
     <defNameContains>
       <li>MoodOffset</li>

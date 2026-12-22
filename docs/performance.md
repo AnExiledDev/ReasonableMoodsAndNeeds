@@ -17,7 +17,7 @@ The mod does its work when settings change and nowhere else. During play it adds
 
 | When | What runs | How often |
 |---|---|---|
-| Game start | Snapshot every ThoughtDef, MentalBreakDef, MentalStateDef and seeker NeedDef, classify each thought, apply the profile | Once. The time is logged as `Tuned N thoughts in X ms.` |
+| Game start | Snapshot every ThoughtDef, MentalBreakDef, MentalStateDef and seeker NeedDef, classify each thought, apply the profile | Once, and again if you change the game's language. The time is logged as `Tuned N thoughts in X ms.` |
 | Settings window closes | Rewrite the same defs from the snapshot | Once per close |
 | Pawn gains a memory | Battle focus prefix | Only while battle focus is enabled |
 | Every tick | Nothing | Never |

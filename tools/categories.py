@@ -31,7 +31,7 @@ cat(6, "needs", "unmet needs", "The always-on thoughts from hunger, tiredness, r
     pats=["Need"],
     files=["Situation_Needs"])
 cat(7, "drugs", "drugs", "Highs, withdrawal and drug cravings. No preset touches these.", 75,
-    names=["TeetotalerVsAddict", "TeetotalerVsChemicalInterest", "ChemicalInterestVsTeetotaler"],
+    names=["TeetotalerVsAddict", "TeetotalerVsChemicalInterest", "ChemicalInterestVsTeetotaler", "Hungover", "Inebriated"],
     pats=["DrugDesire", "Withdrawal", "Addict", "High"])
 cat(8, "environment", "environment and comfort", "Temperature, darkness, getting wet, nudity, damaged clothes, rooms, weather and music.", 40,
     names=["PrisonBarracks"],
@@ -48,7 +48,7 @@ cat(11, "health", "health and pain", "Pain, sickness, pregnancy and the health s
     names=["AnestheticHigh", "PregnancyMood_High"],
     pats=["Pain", "Sick", "Pregnan", "Miscarried", "Stillbirth", "HemogenCraving", "SunlightSensitivity", "Joywire", "Joyfuzz", "TendedBy", "MissingTongue", "Biosculpter", "FedOn", "IngestedHemogen"])
 cat(12, "traits", "traits and genes", "Thoughts that only exist because of a trait or gene: optimist, depressive, pyromaniac, night owl and so on.", 67,
-    names=["WitnessedDeathBloodlust", "HumanLeatherApparelHappy", "ChildlikePositivity"],
+    names=["WitnessedDeathBloodlust", "HumanLeatherApparelHappy", "ChildlikePositivity", "Pyrophobia"],
     pats=["MoodOffset", "Bloodlust", "PyroUsed", "Pyromaniac", "Recluse", "NightOwl", "Undergrounder", "Prosthoph", "Masochist", "Ascetic", "Greedy", "Jealous", "Nudist", "HappyNude", "Brawler", "KillThirst", "BloodRage", "LookChangeDesired"],
     files=["Situation_Traits", "Situation_Genes"],
     traits=True)
