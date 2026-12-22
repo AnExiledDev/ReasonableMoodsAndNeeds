@@ -27,7 +27,8 @@ The mod is ports-and-adapters with a pure core.
 1. `ReasonableMod` constructor reads the saved profile. First install gets the Reasonable preset.
 2. `LongEventHandler.ExecuteWhenFinished` runs `Initialize` once every mod has loaded, so defs other mods patched are part of the snapshot. The catalogs record the vanilla value of every field the mod will ever write.
 3. `Apply` rewrites defs from the snapshot plus the profile. It always starts from the snapshot, so applying twice gives the same result as applying once.
-4. Closing the settings window calls `WriteSettings`, which saves the profile and runs `Apply` again.
+4. Changing the game's language throws away every def and loads them again without restarting. `ThoughtCategoryDef.ResolveReferences` notices that and queues `Initialize` again, so the new defs get a fresh snapshot and the same profile.
+5. Closing the settings window calls `WriteSettings`, which saves the profile and runs `Apply` again.
 
 Nothing is written into save files. Removing the mod restores vanilla on the next launch.
 

@@ -24,6 +24,12 @@ namespace ReasonableMoodsAndNeeds.Game
         public bool matchSocial;
         public bool isFallback;
 
+        public override void ResolveReferences()
+        {
+            base.ResolveReferences();
+            Startup.OnDefsResolved();
+        }
+
         public CategoryRule ToRule() => new CategoryRule(
             defName,
             priority,

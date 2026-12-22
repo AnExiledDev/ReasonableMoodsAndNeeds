@@ -76,12 +76,17 @@ namespace ReasonableMoodsAndNeeds
             Apply();
         }
 
-        /// <summary>Called once, after every mod's static constructors, so other mods' def edits are part of the vanilla snapshot.</summary>
+        /// <summary>
+        /// Called after every mod's static constructors, so other mods' def edits are part of the vanilla snapshot.
+        /// Runs once per def load. Calling it twice on the same defs would snapshot tuned values as vanilla.
+        /// </summary>
         public void Initialize()
         {
             var timer = Stopwatch.StartNew();
 
             Catalogs = new Catalogs(new ThoughtCatalog(), new BreakCatalog(), new NeedCatalog());
+            // The tabs hold the old catalogs, so the next open has to build new ones.
+            window = null;
             Apply();
             timer.Stop();
             Log.Message(LogPrefix + "Tuned " + Catalogs.Thoughts.Entries.Count + " thoughts in " + timer.ElapsedMilliseconds + " ms.");
@@ -115,9 +120,33 @@ namespace ReasonableMoodsAndNeeds
     [StaticConstructorOnStartup]
     public static class Startup
     {
+        private static bool isReloadQueued;
+
         static Startup()
         {
             LongEventHandler.ExecuteWhenFinished(InitializeSafely);
+        }
+
+        /// <summary>
+        /// Changing the language makes the game throw away every def and load them again in the same session.
+        /// Static constructors don't run a second time, so the category defs call this when they are resolved.
+        /// </summary>
+        public static void OnDefsResolved()
+        {
+            var isFirstLoad = LoadedModManager.GetMod<ReasonableMod>()?.Catalogs == null;
+
+            if (isFirstLoad || isReloadQueued)
+                return;
+
+            isReloadQueued = true;
+            // The outer callback runs before the game injects translations. Queueing again from inside it runs last.
+            LongEventHandler.ExecuteWhenFinished(() => LongEventHandler.ExecuteWhenFinished(Reload));
+        }
+
+        private static void Reload()
+        {
+            isReloadQueued = false;
+            InitializeSafely();
         }
 
         private static void InitializeSafely()
