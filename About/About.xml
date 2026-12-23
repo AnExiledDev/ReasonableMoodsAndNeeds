@@ -31,5 +31,7 @@ Performance was the main thing I cared about. Almost all of it works by rewritin
 
 Safe to add to an existing save. Removing it puts every number back to vanilla on the next launch. The one exception is opinion from social memories made while it was on. The game saves that number with the memory, so those keep their tuned value until they fade.
 
+The old B18 version is still up at https://steamcommunity.com/sharedfiles/filedetails/?id=935084395
+
 Needs Harmony. Source is on GitHub under MIT.</description>
 </ModMetaData>
