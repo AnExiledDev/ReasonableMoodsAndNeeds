@@ -37,7 +37,7 @@ You can add it to an existing colony. Removing it puts the thought, break and ne
 
 ## Install
 
-It needs [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077). Until the Workshop page is up, grab the `ReasonableMoodsAndNeeds` artifact from the latest [CI run](https://github.com/AnExiledDev/ReasonableMoodsAndNeeds/actions), unzip it into `RimWorld/Mods/`, and load it after Harmony.
+It needs [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077). The mod is on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3861445176). To install a build by hand, grab the `ReasonableMoodsAndNeeds` artifact from the latest [CI run](https://github.com/AnExiledDev/ReasonableMoodsAndNeeds/actions), unzip it into `RimWorld/Mods/`, and load it after Harmony.
 
 ## Building
 
