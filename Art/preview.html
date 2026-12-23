@@ -1,0 +1,51 @@
+<!doctype html>
+<!-- Source of About/Preview.png. Render with Art/render.sh. Needs the Inter and DejaVu Sans Mono fonts. -->
+<html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1024px;height:1024px;overflow:hidden}
+body{font-family:Inter,sans-serif;color:#fff;position:relative;background:radial-gradient(ellipse 70% 60% at 50% 100%,#16161f 0%,#000 70%)}
+.abs{position:absolute}
+.panel,.ring{left:22px;top:22px;right:22px;bottom:128px;border-radius:26px}
+.panel{background:radial-gradient(circle at 50% 58%,#2c5a34 0%,#14301d 34%,#0c0c11 74%)}
+.ring{border:6px solid transparent;background:linear-gradient(135deg,#00e5ff,#ff2bd6) border-box;-webkit-mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor}
+.title{left:60px;top:58px;font-size:107px;line-height:.95;font-weight:900;letter-spacing:-5px}
+.hook{left:62px;top:288px;font-size:56px;font-weight:800;letter-spacing:-1.5px;color:#8be25a}
+.card{left:62px;right:62px;top:650px;height:200px;border-radius:22px;background:#0b0d10f2;border:4px solid #7bd04a;box-shadow:0 24px 60px #000b;padding:0 38px;display:flex;align-items:center;justify-content:space-between}
+.what{font-size:55px;font-weight:800;letter-spacing:-1.5px;line-height:1.05}
+.nums{display:flex;align-items:center;gap:24px;font-weight:900;letter-spacing:-3px}
+.old{font-size:88px;color:#ff6258;position:relative}
+.old:after{content:"";position:absolute;left:-10px;right:-10px;top:52%;height:9px;background:#fff;border-radius:5px;transform:rotate(-14deg)}
+.new{font-size:128px;color:#8be25a}
+.foot{left:0;right:0;bottom:0;height:128px;display:flex;align-items:center;justify-content:center;gap:34px}
+.name{font-size:62px;font-weight:900;letter-spacing:-2px}.name em{font-style:normal;font-weight:300;letter-spacing:0}
+</style></head><body>
+<div class="abs panel"></div>
+<svg class="abs" style="left:0;top:0" width="1024" height="1024" viewBox="0 0 1024 1024">
+ <defs>
+  <radialGradient id="plate"><stop offset="0" stop-color="#dfe5ea"/><stop offset=".68" stop-color="#eef2f5"/><stop offset=".72" stop-color="#b9c3cb"/><stop offset="1" stop-color="#f7f9fa"/></radialGradient>
+  <linearGradient id="meat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9703c"/><stop offset="1" stop-color="#7c3517"/></linearGradient>
+  <filter id="b"><feGaussianBlur stdDeviation="14"/></filter>
+ </defs>
+ <!-- grass the plate sits on -->
+ <g stroke-linecap="round" stroke-width="9" fill="none">
+  <g stroke="#3f8a3c"><path d="M190 640q-6-60-44-92M214 640q2-70-10-112M240 640q14-50 44-74M792 640q-14-54-46-78M818 640q-2-72 12-114M842 640q8-58 46-88"/></g>
+  <g stroke="#69bb4c"><path d="M202 642q-14-40-40-54M228 642q8-60 26-92M806 642q-6-60-24-96M830 642q14-44 40-58"/></g>
+ </g>
+ <ellipse cx="512" cy="612" rx="290" ry="42" fill="#000" opacity=".6" filter="url(#b)"/>
+ <ellipse cx="512" cy="566" rx="278" ry="80" fill="#8a969f"/>
+ <ellipse cx="512" cy="554" rx="278" ry="80" fill="url(#plate)"/>
+ <!-- the meal -->
+ <ellipse cx="506" cy="556" rx="172" ry="40" fill="#8f9aa2" opacity=".55"/>
+ <path d="M372 540q-6-74 78-88 86-12 122 34 28 42-14 66-92 34-186-12z" fill="url(#meat)"/>
+ <path d="M396 520q8-46 66-50 54-2 82 18" fill="none" stroke="#e79a62" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+ <path d="M438 536l28-52M486 542l26-54M532 536l20-38" stroke="#5a230e" stroke-width="9" stroke-linecap="round"/>
+ <g><circle cx="604" cy="508" r="30" fill="#4f9d3a"/><circle cx="642" cy="500" r="34" fill="#5fb347"/><circle cx="626" cy="532" r="34" fill="#458c33"/><circle cx="664" cy="532" r="26" fill="#6cc452"/></g>
+ <!-- steam -->
+ <g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".38"><path d="M440 432q-20-22 0-40t0-24M508 424q-20-22 0-40t0-22M576 432q-20-22 0-40t0-24"/></g>
+</svg>
+<div class="abs title">Reasonable<br>Moods and Needs</div>
+<div class="abs hook">Tired of whiny colonists?</div>
+<div class="abs card"><div class="what">Ate without<br>table</div><div class="nums"><span class="old">-3</span><span class="new">-1.5</span></div></div>
+<div class="abs ring"></div>
+<div class="abs foot"><svg viewBox="52 80 152 92" width="122" height="74" style="overflow:visible"><defs><mask id="m"><rect width="256" height="256" fill="#fff"/><rect y="104" width="256" height="9"/><rect y="138" width="256" height="5"/></mask></defs><g mask="url(#m)" font-family="DejaVu Sans Mono" font-weight="700" font-size="104" text-anchor="middle"><text x="122" y="164" fill="#00e5ff" opacity=".9">xD</text><text x="134" y="164" fill="#ff2bd6" opacity=".9">xD</text><text x="128" y="164" fill="#fff">xD</text></g></svg><div class="name">AnExiledDev's <em>Mods</em></div></div>
+</body></html>

@@ -9,6 +9,10 @@ Operator, 2026-10-11 (op:2026-10-11-0736-7e53):
 
 > I will bring it over to my PC when it's ready for testing, to conduct the testing.
 
+Operator, 2026-12-23 (op:2026-12-23-0308-0f80):
+
+> I've already tested it in-game.
+
 ## What is already verified
 
 - The pure core (math, presets, codec, classifier) has unit tests, run in CI.
@@ -16,7 +20,7 @@ Operator, 2026-10-11 (op:2026-10-11-0736-7e53):
 - Category coverage was simulated against 877 vanilla and DLC thoughts.
 - On 2026-12-22 the 1.7 build was run against the real RimWorld 1.7.5041 game files and Harmony 3.0.0-rc.11, outside the game, with Core, Royalty, Ideology and Biotech defs (839 thoughts). All 19 categories load, file names match, the Reasonable preset changes thoughts, breaks and needs, applying it again changes nothing, the Vanilla preset puts everything back, the battle focus patch goes on and off, and the settings survive a language change. That covers the loading half of checks 1, 2 and 3. The settings window and live colonists were not part of it.
 
-Nothing has been run inside the actual game. RimWorld isn't installed on the build machine.
+The operator tested the mod in the game and said so on 2026-12-23. RimWorld isn't installed on the build machine, so the checks below are still the list to use after a change.
 
 ## Install
 
