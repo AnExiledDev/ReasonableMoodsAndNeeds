@@ -1,0 +1,11 @@
+import sys,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from pawn import *
+os.makedirs(ART+'pawn',exist_ok=True)
+V=dict(hair='Mess',haircol='#c8642c',skin='#eebd96',wear=[('ShirtBasic/ShirtBasic','#4d86b8')])
+pawn('rage',mood='rage',**V); pawn('calm',mood='calm',**V)
+pawn('duster',hat=('CowboyHat/CowboyHat','#9a6b3f'),wear=[('ShirtBasic/ShirtBasic','#d9cfb8'),('Duster/Duster','#8a5a34')],beard='BeardStubble',haircol='#3a2a20',skin='#d39a6c')
+pawn('woman',body='Female',head='Female/Female_Average_Normal',hair='Wavy',haircol='#2b2430',skin='#a8704a',wear=[('ShirtButton/ShirtButton','#c65b4a')])
+pawn('soldier',body='Male',hat=('SimpleHelmet/SimpleHelmet','#6f7a5a'),wear=[('ShirtBasic/ShirtBasic','#6b705a'),('FlakVest/FlakVest','#5a5f4a')],skin='#e3b48c',face='east')
+pawn('ranger',hat=('CowboyHat/CowboyHat','#9a6b3f'),wear=[('ShirtBasic/ShirtBasic','#d9cfb8'),('Duster/Duster','#8a5a34')],haircol='#3a2a20',skin='#d39a6c',face='east')
+pawn('raider',hair='Bowlcut',haircol='#2a1c14',wear=[('TribalA/TribalA','#7a3a2a')],skin='#c08a60',face='east',flip=True)
+pawn('raider2',hair='Mohawk',haircol='#b8302a',wear=[('Jacket/Jacket','#3a3a3e')],skin='#e3b48c',face='east',flip=True)
