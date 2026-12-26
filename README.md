@@ -50,6 +50,10 @@ dotnet build Source/ReasonableMoodsAndNeeds -c Release
 
 The build drops `ReasonableMoodsAndNeeds.dll` into `1.6/Assemblies/`; build with `-p:RimWorldVersion=1.7` for `1.7/Assemblies/` (1.7 runs on .NET 10 and Harmony 3). If you want to see how it's put together, [docs/design.md](docs/design.md) covers the layout and what each setting writes, and the categories live in `tools/categories.py`, which generates `Common/Defs/ThoughtCategories.xml`.
 
+The Workshop images are drawn with the game's own art by `Art/render.sh`, which needs the `Assets.zip` from a RimWorld 1.7 install. The gallery images are in `Art/gallery/`. Don't commit the textures it unpacks.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+Portions of the materials used to create this content/mod are trademarks and/or copyrighted works of Ludeon Studios Inc. All rights reserved by Ludeon. This content/mod is not official and is not endorsed by Ludeon.

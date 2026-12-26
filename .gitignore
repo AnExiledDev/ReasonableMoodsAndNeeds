@@ -8,3 +8,7 @@ obj/
 .claude/
 TestResults/
 /1.7/Assemblies/
+/Art/png/
+/Art/pawn/
+/Art/prop/
+__pycache__/
